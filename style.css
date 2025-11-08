@@ -1,0 +1,37 @@
+.slider {
+  width: 600px;
+  height: 350px;
+  position: relative;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 10px;
+  border: 2px solid #333;
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+  height: 100%;
+}
+
+.slides img {
+  width: 600px;
+  height: 350px;
+  object-fit: cover;
+}
+
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.5);
+  color: #fff;
+  border: none;
+  font-size: 24px;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
